@@ -16,3 +16,22 @@ h2 {text-align: center;
     flex-wrap: wrap;
 }
 
+.container{
+    border: 2px solid black;
+    padding: 8px 10px;
+    min-height: 260px;
+    box-sizing: border-box;
+}
+
+.card{
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+    width: 280px;
+    height: 205px;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+
