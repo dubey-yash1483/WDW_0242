@@ -9,4 +9,18 @@ body {
     height: 100px;
 }
 
+/* Block property */
+.header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Inline property */
+.header span {
+    display: inline;
+    color: red;
+}
+
         
