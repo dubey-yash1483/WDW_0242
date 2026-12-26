@@ -1,0 +1,18 @@
+body {
+    font-family:"Times New Roman", serif;
+    margin: 2px 19px;
+    background: white;
+}
+
+h2 {text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 18 px;
+    flex-wrap: wrap;
+}
+
