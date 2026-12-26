@@ -26,4 +26,27 @@ h1 {
     height: 200px;
 }
 
+.product h3 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.description {
+    font-size: 12px;
+    color: gray;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+.old-price {
+    color: gray;
+    text-decoration: line-through;
+    font-size: 12px;
+}
+
+        
+
         
